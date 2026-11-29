@@ -1,2 +1,0 @@
-# The UDP client/server use only Python standard-library modules.
-# OS-Ken is installed separately in the Ubuntu/Mininet environment.
