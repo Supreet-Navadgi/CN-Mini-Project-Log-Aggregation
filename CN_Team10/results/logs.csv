@@ -1,0 +1,9 @@
+Receive_Time,Client,Sequence,Severity,Message
+2026-10-20T17:46:37.519,host1,1,INFO,Application started
+2026-10-20T17:46:38.019,host1,2,WARNING,Memory usage is high
+2026-10-20T17:46:38.523,host1,3,ERROR,Database connection failed
+2026-10-20T17:46:39.023,host1,4,CRITICAL,Server failure detected
+2026-10-21T19:02:36.812,host1,1,INFO,Application started
+2026-10-21T19:02:37.315,host1,2,WARNING,Memory usage is high
+2026-10-21T19:02:37.822,host1,3,ERROR,Database connection failed
+2026-10-21T19:02:38.321,host1,4,CRITICAL,Server failure detected
